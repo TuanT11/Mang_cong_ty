@@ -72,7 +72,6 @@ Dự án xây dựng và triển khai hệ thống mạng nội bộ cho doanh n
 ## Định tuyến
 
 ### Phương pháp sử dụng
-- Static Routing (thủ công)
 - OSPF (động)
 
 ### So sánh
@@ -100,7 +99,7 @@ show ip route
 - Kiến thức:
   - Subnetting
   - VLSM
-  - Routing (OSPF, Static)
+  - Routing (OSPF)
 
 ---
 
